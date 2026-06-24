@@ -1,0 +1,17 @@
+# Python virtualenv (recreate with setup.sh)
+.venv/
+__pycache__/
+*.pyc
+
+# Local Claude Code settings
+.claude/
+
+# Runtime state & secrets. None of this should ever be committed — secrets live
+# in the macOS Keychain and in ~/.boxing-signup/ (outside this repo), but guard
+# anyway in case anything is ever written here.
+.boxing-signup/
+cookies.json
+credentials.json
+refresh-token
+*.log
+debug/
